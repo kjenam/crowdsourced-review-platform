@@ -1,0 +1,113 @@
+.business-detail-page {
+  padding: 20px 0;
+}
+
+.business-header {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.business-hero-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.business-header-info {
+  padding: 30px;
+}
+
+.business-header-info h1 {
+  margin: 0 0 12px 0;
+  color: #2c3e50;
+}
+
+.business-header-info p {
+  margin: 8px 0;
+  color: #7f8c8d;
+}
+
+.business-rating-large {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 1.2rem;
+}
+
+.business-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .business-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.reviews-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.reviews-section h2 {
+  margin: 0 0 24px 0;
+  color: #2c3e50;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.review-card {
+  padding: 20px;
+  border: 1px solid #ecf0f1;
+  border-radius: 8px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.review-date {
+  color: #95a5a6;
+  font-size: 0.9rem;
+}
+
+.review-ratings {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  color: #f39c12;
+  font-size: 0.9rem;
+}
+
+.review-comment {
+  color: #34495e;
+  line-height: 1.6;
+}
+
+.review-form-section {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.login-prompt {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}

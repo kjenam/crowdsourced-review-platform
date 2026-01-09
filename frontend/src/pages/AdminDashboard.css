@@ -1,0 +1,91 @@
+.admin-dashboard {
+  padding: 20px 0;
+}
+
+.admin-dashboard h1 {
+  margin: 0 0 12px 0;
+  color: #2c3e50;
+}
+
+.admin-dashboard h2 {
+  margin: 20px 0;
+  color: #34495e;
+}
+
+.pending-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-review-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .admin-review-card {
+    flex-direction: column;
+  }
+}
+
+.review-info {
+  flex: 1;
+}
+
+.review-info h3 {
+  margin: 0 0 8px 0;
+  color: #2c3e50;
+}
+
+.reviewer {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin: 4px 0 12px 0;
+}
+
+.review-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 120px;
+}
+
+.approve-btn {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.approve-btn:hover {
+  background-color: #229954;
+}
+
+.reject-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.reject-btn:hover {
+  background-color: #c0392b;
+}
+
+.no-pending {
+  text-align: center;
+  color: #7f8c8d;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+}

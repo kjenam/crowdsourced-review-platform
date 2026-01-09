@@ -1,0 +1,58 @@
+.business-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.business-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.business-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.business-info {
+  padding: 16px;
+}
+
+.business-info h3 {
+  margin: 0 0 8px 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+.business-category {
+  color: #3498db;
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+.business-address {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+.business-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.rating-stars {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+.review-count {
+  color: #95a5a6;
+  font-size: 0.9rem;
+}
